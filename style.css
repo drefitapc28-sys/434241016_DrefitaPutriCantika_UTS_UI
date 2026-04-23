@@ -439,8 +439,17 @@ footer { background: var(--charcoal); color: var(--white); padding: 4rem 6% 2rem
 @media (max-width: 600px) {
   .nav-links { display: none; }
   .hero-text h1 { font-size: 1.9rem; }
-  .hero::after { display: none; }
-  .sc-circle-sm, .sc-tri-fill { display: none; }
+  .hero::after { 
+    width: 100px; height: 100px;
+    bottom: -50px;
+  }
+  .sc-circle-sm {
+    width: 55px; height: 55px;
+    bottom: -40px;
+  }
+  .sc-tri-fill {
+    bottom: -120px;
+  }
   .cards-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
   .big-quote { padding: 4rem 5%; }
